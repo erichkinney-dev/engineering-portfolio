@@ -1,0 +1,6 @@
+e4_del_t112	runTest(112, 'NGrids', 4, 'Save', 'e4_del_t112')
+e4_del_t113	runTest(113, 'NGrids', 3, 'Save', 'e4_del_t113')
+e4_del_t103	runTest(103, 'NGrids', 4, 'Save', 'e4_del_t103')
+e4_del_t111	runTest(111, 'NGrids', 5, 'Save', 'e4_del_t111')
+e4_del_t102	runTest(102, 'NGrids', 5, 'Save', 'e4_del_t102')
+e4_del_t101	runTest(101, 'NGrids', 5, 'Save', 'e4_del_t101')
