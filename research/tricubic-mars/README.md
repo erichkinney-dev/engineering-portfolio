@@ -5,9 +5,8 @@
 Graduate research in computational mathematics at Zhejiang University, School of
 Mathematical Sciences, supervised by Professor Qinghai Zhang. I left the program
 in 2021 with a certificate of completion rather than the degree; the thesis was
-not finished there. This entry is the paper and a summary of
-what it establishes; the MATLAB implementation lives in a separate private
-repository, noted at the bottom.
+not finished there. This entry is the paper, a
+summary of what it establishes, and the full MATLAB implementation.
 
 ## The problem
 
