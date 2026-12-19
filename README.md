@@ -54,8 +54,8 @@ plus a single command to reproduce every result.
 
 ## Research
 
-Master's research from Zhejiang University, included with its paper and its
-complete source.
+Graduate research in computational mathematics from Zhejiang University,
+included with its paper and its complete source.
 
 | Work | Contribution |
 | --- | --- |
