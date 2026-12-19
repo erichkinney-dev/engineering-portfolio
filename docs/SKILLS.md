@@ -53,7 +53,7 @@ so nothing here is aspirational.
 | Activation functions | `SL` — ReLU/GELU/SiLU/tanh compared at fixed architecture |
 | Experimental design and hypothesis testing | `SL` — hypothesis registered before tuning, then evaluated and partially refuted; `OL` — three pre-registered hypotheses, each resolved against explicit acceptance criteria |
 | Custom optimizer implementation | `OL` — Adam without bias correction, written as a `torch.optim.Optimizer` subclass |
-| Coupled vs. decoupled weight decay | `OL` — the largest single effect measured: +0.267 Macro-F1 from the coupling alone |
+| Coupled vs. decoupled weight decay | `OL` — the largest single effect measured: +0.267 Macro-F1 for decoupled weight decay over coupled L2 |
 | Randomized optimization | `OL` — RHC, SA, and GA as gradient-free search, and why final-layer search cannot fix a frozen representation |
 | Compute budgeting | `OL` — gradient and function evaluations counted separately so methods compete on equal cost |
 | Model selection without labels | `UL` — elbow, silhouette, and BIC; and why BIC is required when log-likelihood always rises with capacity |

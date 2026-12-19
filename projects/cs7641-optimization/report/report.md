@@ -14,8 +14,8 @@ The headline result is a hierarchy that a lot of practitioners have backwards:
 > **How weight decay is applied mattered roughly ten times more than which
 > optimizer applied it.** Coupled L2 = 0.01 collapses test Macro-F1 to 0.4030.
 > Remove or decouple it and every optimizer tested lands in [0.6641, 0.7035] —
-> a spread narrower than seed noise. Fixing the coupling is worth **+0.267
-> Macro-F1 at zero additional compute.**
+> a spread narrower than seed noise. Decoupling is worth **+0.267 Macro-F1 at
+> zero additional compute.**
 
 ---
 
@@ -141,8 +141,8 @@ bias correction **removed** got there fastest of all.
 
 ## Analysis
 
-**The lever hierarchy is the finding.** Weight-decay *coupling* is worth +0.267
-Macro-F1. Optimizer *choice*, across seven conditions, is worth 0.039 — inside
+**The lever hierarchy is the finding.** Removing the weight-decay coupling is
+worth +0.267 Macro-F1 — coupled L2 at 0.01 is what costs it. Optimizer *choice*, across seven conditions, is worth 0.039 — inside
 seed noise. Regularization is worth ~+0.031 and buys minority recall
 specifically. These are not interchangeable knobs, and they are not the order
 most tuning effort goes in.

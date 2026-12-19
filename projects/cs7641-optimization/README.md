@@ -36,7 +36,7 @@ optimizer applied it.**
 
 Coupled L2 collapses Macro-F1 to 0.4030; removing or decoupling it restores every
 optimizer tested to [0.6641, 0.7035] — a spread narrower than seed noise. Fixing
-the coupling is worth **+0.267 Macro-F1 at no extra compute**.
+decoupling is worth **+0.267 Macro-F1 at no extra compute**.
 
 Three hypotheses were registered before running anything. All three came back
 **partially supported with a specific premise rejected** — including a prediction
